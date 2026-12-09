@@ -7,6 +7,8 @@
   &nbsp;·&nbsp;
   <a href="https://github.com/wink-browser/wink">Source code</a>
   &nbsp;·&nbsp;
+  <a href="https://github.com/wink-browser/wink/tree/main/plugin">Claude plugin</a>
+  &nbsp;·&nbsp;
   <a href="https://wink.minnebo.ai/vs-playwright">Wink vs Playwright</a>
   &nbsp;·&nbsp;
   <a href="https://wink.minnebo.ai">Website</a>
@@ -33,8 +35,16 @@
 
 ### Try it in a minute
 
-1. [Download Wink](https://wink.minnebo.ai/download) (macOS 14 or later, Apple silicon), move it to Applications and open it once. If Claude Code is installed, Wink adds itself to Claude Code's MCP servers.
+1. In Claude Code, add the plugin:
+
+   ```
+   /plugin install wink-browser --marketplace wink-browser/wink
+   ```
+
+   Then run `/wink-browser:setup`. Claude says what it is about to download, and installs the signed, notarized Wink app once you agree (macOS 14 or later, Apple silicon). Or [download Wink](https://wink.minnebo.ai/download) yourself, move it to Applications and open it once: if Claude Code is installed, Wink adds itself to Claude Code's MCP servers.
+
 2. Ask Claude Code: *"Open localhost:3000 in Wink, sign up with a test account, and tell me what errors show up in the console."*
+
 3. For CI or parallel agents, `wink-mcp --headless` gives each agent its own invisible, throwaway Wink.
 
 ### By the numbers
